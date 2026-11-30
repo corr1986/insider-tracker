@@ -1,14 +1,14 @@
 # Portfolio Simulato — Insider Tracker
-*Aggiornato: 30/11/2026 23:20 (Bali) — [📊 Vedi su GitHub](https://github.com/corr1986/insider-tracker/blob/main/Portfolio%20Simulato.md)*
+*Aggiornato: 01/12/2026 00:20 (Bali) — [📊 Vedi su GitHub](https://github.com/corr1986/insider-tracker/blob/main/Portfolio%20Simulato.md)*
 
 ## Riepilogo
 | Voce | Valore |
 |---|---|
 | Capitale iniziale | $20,000 |
 | Cash disponibile | $13,063 |
-| Valore posizioni | $5,414 |
-| **Equity totale** | **$18,476** |
-| P&L non realizzato | +$414 |
+| Valore posizioni | $5,490 |
+| **Equity totale** | **$18,552** |
+| P&L non realizzato | +$490 |
 | P&L realizzato | $1,937 |
 | Trade chiusi | 76 (34W / 42L) |
 | Win Rate | 45% |
@@ -16,10 +16,10 @@
 ## Posizioni aperte
 | Ticker | Score | Entry | Qty | Prezzo att. | P&L % | P&L $ | Investito | Scadenza |
 |---|---|---|---|---|---|---|---|---|
-| **CCG** | 🟢 11 | $11.82 | 84.6 | $13.56 | +14.72% | +$147 | $1,000 | 07/12 |
-| **KDK** | 🟢 11 | $1.28 | 781.2 | $1.41 | +10.16% | +$102 | $1,000 | 04/12 |
-| **KDK** | 🟢 11 | $1.28 | 781.2 | $1.41 | +10.16% | +$102 | $1,000 | 03/12 |
-| **PAM** | 🔥 20 | $62.10 | 32.2 | $64.06 | +3.16% | +$63 | $2,000 | 01/12 |
+| **CCG** | 🟢 11 | $11.82 | 84.6 | $13.08 | +10.66% | +$107 | $1,000 | 07/12 |
+| **KDK** | 🟢 11 | $1.28 | 781.2 | $1.49 | +16.02% | +$160 | $1,000 | 04/12 |
+| **KDK** | 🟢 11 | $1.28 | 781.2 | $1.49 | +16.02% | +$160 | $1,000 | 03/12 |
+| **PAM** | 🔥 20 | $62.10 | 32.2 | $64.05 | +3.14% | +$63 | $2,000 | 01/12 |
 
 ## Storico trade chiusi
 | Data | Ticker | Score | Entry | Uscita | Investito | P&L | % |

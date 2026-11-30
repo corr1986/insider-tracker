@@ -11,8 +11,8 @@
       "shares": 32.2061,
       "invested": 2000.0,
       "exit_date_target": "2026-12-01",
-      "current_price": 64.06,
-      "unrealized_pnl": 63.12
+      "current_price": 64.05,
+      "unrealized_pnl": 62.8
     },
     {
       "ticker": "KDK",
@@ -23,8 +23,8 @@
       "shares": 781.25,
       "invested": 1000.0,
       "exit_date_target": "2026-12-03",
-      "current_price": 1.4101,
-      "unrealized_pnl": 101.64
+      "current_price": 1.485,
+      "unrealized_pnl": 160.16
     },
     {
       "ticker": "KDK",
@@ -35,8 +35,8 @@
       "shares": 781.25,
       "invested": 1000.0,
       "exit_date_target": "2026-12-04",
-      "current_price": 1.4101,
-      "unrealized_pnl": 101.64
+      "current_price": 1.485,
+      "unrealized_pnl": 160.16
     },
     {
       "ticker": "CCG",
@@ -47,8 +47,8 @@
       "shares": 84.6024,
       "invested": 1000.0,
       "exit_date_target": "2026-12-07",
-      "current_price": 13.56,
-      "unrealized_pnl": 147.21
+      "current_price": 13.08,
+      "unrealized_pnl": 106.6
     }
   ],
   "closed": [
