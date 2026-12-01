@@ -11,8 +11,8 @@
       "shares": 781.25,
       "invested": 1000.0,
       "exit_date_target": "2026-12-03",
-      "current_price": 1.46,
-      "unrealized_pnl": 140.63
+      "current_price": 1.64,
+      "unrealized_pnl": 281.25
     },
     {
       "ticker": "KDK",
@@ -23,8 +23,8 @@
       "shares": 781.25,
       "invested": 1000.0,
       "exit_date_target": "2026-12-04",
-      "current_price": 1.46,
-      "unrealized_pnl": 140.63
+      "current_price": 1.64,
+      "unrealized_pnl": 281.25
     },
     {
       "ticker": "CCG",
@@ -35,20 +35,20 @@
       "shares": 84.6024,
       "invested": 1000.0,
       "exit_date_target": "2026-12-07",
-      "current_price": 12.41,
-      "unrealized_pnl": 49.92
+      "current_price": 14.005,
+      "unrealized_pnl": 184.86
     },
     {
       "ticker": "APLD",
       "yf_ticker": "APLD",
       "score": 8,
       "signal_date": "2026-12-01",
-      "entry_price": null,
-      "shares": null,
+      "entry_price": 14.48,
+      "shares": 34.5304,
       "invested": 500.0,
       "exit_date_target": "2026-12-08",
-      "current_price": 13.88,
-      "unrealized_pnl": null
+      "current_price": 15.06,
+      "unrealized_pnl": 20.03
     }
   ],
   "closed": [
