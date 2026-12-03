@@ -1,19 +1,7 @@
 {
   "capital_initial": 20000.0,
-  "cash": 14154.54,
+  "cash": 15490.48,
   "positions": [
-    {
-      "ticker": "KDK",
-      "yf_ticker": "KDK",
-      "score": 11,
-      "signal_date": "2026-11-26",
-      "entry_price": 1.28,
-      "shares": 781.25,
-      "invested": 1000.0,
-      "exit_date_target": "2026-12-03",
-      "current_price": 1.665,
-      "unrealized_pnl": 300.78
-    },
     {
       "ticker": "KDK",
       "yf_ticker": "KDK",
@@ -23,8 +11,8 @@
       "shares": 781.25,
       "invested": 1000.0,
       "exit_date_target": "2026-12-04",
-      "current_price": 1.665,
-      "unrealized_pnl": 300.78
+      "current_price": 1.71,
+      "unrealized_pnl": 335.94
     },
     {
       "ticker": "CCG",
@@ -35,8 +23,8 @@
       "shares": 84.6024,
       "invested": 1000.0,
       "exit_date_target": "2026-12-07",
-      "current_price": 15.185,
-      "unrealized_pnl": 284.69
+      "current_price": 14.6,
+      "unrealized_pnl": 235.19
     },
     {
       "ticker": "APLD",
@@ -47,8 +35,8 @@
       "shares": 34.5304,
       "invested": 500.0,
       "exit_date_target": "2026-12-08",
-      "current_price": 15.685,
-      "unrealized_pnl": 41.61
+      "current_price": 15.69,
+      "unrealized_pnl": 41.78
     },
     {
       "ticker": "NLY",
@@ -59,8 +47,8 @@
       "shares": 28.0584,
       "invested": 500.0,
       "exit_date_target": "2026-12-09",
-      "current_price": 17.56,
-      "unrealized_pnl": -7.3
+      "current_price": 17.52,
+      "unrealized_pnl": -8.42
     }
   ],
   "closed": [
@@ -1049,6 +1037,19 @@
       "exit_date": "2026-12-01",
       "pnl": 91.79,
       "pnl_pct": 4.59,
+      "closed_by": "expiry"
+    },
+    {
+      "ticker": "KDK",
+      "score": 11,
+      "signal_date": "2026-11-26",
+      "entry_price": 1.28,
+      "shares": 781.25,
+      "invested": 1000.0,
+      "exit_price": 1.71,
+      "exit_date": "2026-12-03",
+      "pnl": 335.94,
+      "pnl_pct": 33.59,
       "closed_by": "expiry"
     }
   ]

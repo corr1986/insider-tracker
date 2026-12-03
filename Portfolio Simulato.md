@@ -1,30 +1,30 @@
 # Portfolio Simulato — Insider Tracker
-*Aggiornato: 03/12/2026 04:20 (Bali) — [📊 Vedi su GitHub](https://github.com/corr1986/insider-tracker/blob/main/Portfolio%20Simulato.md)*
+*Aggiornato: 03/12/2026 15:20 (Bali) — [📊 Vedi su GitHub](https://github.com/corr1986/insider-tracker/blob/main/Portfolio%20Simulato.md)*
 
 ## Riepilogo
 | Voce | Valore |
 |---|---|
 | Capitale iniziale | $20,000 |
-| Cash disponibile | $14,155 |
-| Valore posizioni | $4,921 |
-| **Equity totale** | **$19,075** |
-| P&L non realizzato | +$921 |
-| P&L realizzato | $1,845 |
-| Trade chiusi | 77 (35W / 42L) |
-| Win Rate | 45% |
+| Cash disponibile | $15,490 |
+| Valore posizioni | $3,604 |
+| **Equity totale** | **$19,095** |
+| P&L non realizzato | +$604 |
+| P&L realizzato | $1,510 |
+| Trade chiusi | 78 (36W / 42L) |
+| Win Rate | 46% |
 
 ## Posizioni aperte
 | Ticker | Score | Entry | Qty | Prezzo att. | P&L % | P&L $ | Investito | Scadenza |
 |---|---|---|---|---|---|---|---|---|
-| **NLY** | 🟡 8 | $17.82 | 28.1 | $17.56 | -1.46% | $7 | $500 | 09/12 |
-| **APLD** | 🟡 8 | $14.48 | 34.5 | $15.69 | +8.32% | +$42 | $500 | 08/12 |
-| **CCG** | 🟢 11 | $11.82 | 84.6 | $15.19 | +28.47% | +$285 | $1,000 | 07/12 |
-| **KDK** | 🟢 11 | $1.28 | 781.2 | $1.67 | +30.08% | +$301 | $1,000 | 04/12 |
-| **KDK** | 🟢 11 | $1.28 | 781.2 | $1.67 | +30.08% | +$301 | $1,000 | 03/12 |
+| **NLY** | 🟡 8 | $17.82 | 28.1 | $17.52 | -1.68% | $8 | $500 | 09/12 |
+| **APLD** | 🟡 8 | $14.48 | 34.5 | $15.69 | +8.36% | +$42 | $500 | 08/12 |
+| **CCG** | 🟢 11 | $11.82 | 84.6 | $14.60 | +23.52% | +$235 | $1,000 | 07/12 |
+| **KDK** | 🟢 11 | $1.28 | 781.2 | $1.71 | +33.59% | +$336 | $1,000 | 04/12 |
 
 ## Storico trade chiusi
 | Data | Ticker | Score | Entry | Uscita | Investito | P&L | % |
 |---|---|---|---|---|---|---|---|
+| 03/12 | KDK | 11 | $1.28 | $1.71 | $1,000 | +$336 | +33.6% |
 | 01/12 | PAM | 20 | $62.10 | $64.95 | $2,000 | +$92 | +4.6% |
 | 26/11 | UPST | 15 | $17.01 | $17.26 | $2,000 | +$29 | +1.5% |
 | 23/11 | PAM | 19 | $62.86 | $60.63 | $2,000 | $71 | -3.5% |
