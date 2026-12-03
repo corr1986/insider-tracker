@@ -11,8 +11,8 @@
       "shares": 781.25,
       "invested": 1000.0,
       "exit_date_target": "2026-12-04",
-      "current_price": 1.71,
-      "unrealized_pnl": 335.94
+      "current_price": 1.715,
+      "unrealized_pnl": 339.84
     },
     {
       "ticker": "CCG",
@@ -23,8 +23,8 @@
       "shares": 84.6024,
       "invested": 1000.0,
       "exit_date_target": "2026-12-07",
-      "current_price": 14.6,
-      "unrealized_pnl": 235.19
+      "current_price": 14.0,
+      "unrealized_pnl": 184.43
     },
     {
       "ticker": "APLD",
@@ -35,8 +35,8 @@
       "shares": 34.5304,
       "invested": 500.0,
       "exit_date_target": "2026-12-08",
-      "current_price": 15.69,
-      "unrealized_pnl": 41.78
+      "current_price": 15.79,
+      "unrealized_pnl": 45.23
     },
     {
       "ticker": "NLY",
@@ -47,8 +47,8 @@
       "shares": 28.0584,
       "invested": 500.0,
       "exit_date_target": "2026-12-09",
-      "current_price": 17.52,
-      "unrealized_pnl": -8.42
+      "current_price": 17.295,
+      "unrealized_pnl": -14.73
     }
   ],
   "closed": [
