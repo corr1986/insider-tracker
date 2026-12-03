@@ -35,8 +35,8 @@
       "shares": 34.5304,
       "invested": 500.0,
       "exit_date_target": "2026-12-08",
-      "current_price": 15.79,
-      "unrealized_pnl": 45.23
+      "current_price": 16.35,
+      "unrealized_pnl": 64.57
     },
     {
       "ticker": "NLY",
@@ -47,8 +47,8 @@
       "shares": 28.0584,
       "invested": 500.0,
       "exit_date_target": "2026-12-09",
-      "current_price": 17.295,
-      "unrealized_pnl": -14.73
+      "current_price": 17.2901,
+      "unrealized_pnl": -14.87
     }
   ],
   "closed": [
