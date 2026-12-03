@@ -11,8 +11,8 @@
       "shares": 781.25,
       "invested": 1000.0,
       "exit_date_target": "2026-12-04",
-      "current_price": 1.665,
-      "unrealized_pnl": 300.78
+      "current_price": 1.64,
+      "unrealized_pnl": 281.25
     },
     {
       "ticker": "CCG",
@@ -35,8 +35,8 @@
       "shares": 34.5304,
       "invested": 500.0,
       "exit_date_target": "2026-12-08",
-      "current_price": 16.215,
-      "unrealized_pnl": 59.91
+      "current_price": 16.1084,
+      "unrealized_pnl": 56.23
     },
     {
       "ticker": "NLY",
@@ -47,8 +47,8 @@
       "shares": 28.0584,
       "invested": 500.0,
       "exit_date_target": "2026-12-09",
-      "current_price": 17.45,
-      "unrealized_pnl": -10.38
+      "current_price": 17.5429,
+      "unrealized_pnl": -7.77
     }
   ],
   "closed": [
