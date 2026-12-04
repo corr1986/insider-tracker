@@ -1,14 +1,14 @@
 # Portfolio Simulato — Insider Tracker
-*Aggiornato: 04/12/2026 22:20 (Bali) — [📊 Vedi su GitHub](https://github.com/corr1986/insider-tracker/blob/main/Portfolio%20Simulato.md)*
+*Aggiornato: 04/12/2026 23:20 (Bali) — [📊 Vedi su GitHub](https://github.com/corr1986/insider-tracker/blob/main/Portfolio%20Simulato.md)*
 
 ## Riepilogo
 | Voce | Valore |
 |---|---|
 | Capitale iniziale | $20,000 |
 | Cash disponibile | $16,780 |
-| Valore posizioni | $2,281 |
-| **Equity totale** | **$19,061** |
-| P&L non realizzato | +$281 |
+| Valore posizioni | $2,186 |
+| **Equity totale** | **$18,965** |
+| P&L non realizzato | +$186 |
 | P&L realizzato | $1,220 |
 | Trade chiusi | 79 (37W / 42L) |
 | Win Rate | 47% |
@@ -16,9 +16,9 @@
 ## Posizioni aperte
 | Ticker | Score | Entry | Qty | Prezzo att. | P&L % | P&L $ | Investito | Scadenza |
 |---|---|---|---|---|---|---|---|---|
-| **NLY** | 🟡 8 | $17.82 | 28.1 | $17.69 | -0.73% | $4 | $500 | 09/12 |
-| **APLD** | 🟡 8 | $14.48 | 34.5 | $16.17 | +11.67% | +$58 | $500 | 08/12 |
-| **CCG** | 🟢 11 | $11.82 | 84.6 | $14.50 | +22.67% | +$227 | $1,000 | 07/12 |
+| **NLY** | 🟡 8 | $17.82 | 28.1 | $17.73 | -0.51% | $3 | $500 | 09/12 |
+| **APLD** | 🟡 8 | $14.48 | 34.5 | $14.59 | +0.73% | +$4 | $500 | 08/12 |
+| **CCG** | 🟢 11 | $11.82 | 84.6 | $14.00 | +18.44% | +$184 | $1,000 | 07/12 |
 
 ## Storico trade chiusi
 | Data | Ticker | Score | Entry | Uscita | Investito | P&L | % |
