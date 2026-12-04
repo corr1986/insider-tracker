@@ -11,8 +11,8 @@
       "shares": 84.6024,
       "invested": 1000.0,
       "exit_date_target": "2026-12-07",
-      "current_price": 14.0,
-      "unrealized_pnl": 184.43
+      "current_price": 13.6782,
+      "unrealized_pnl": 157.21
     },
     {
       "ticker": "APLD",
@@ -23,8 +23,8 @@
       "shares": 34.5304,
       "invested": 500.0,
       "exit_date_target": "2026-12-08",
-      "current_price": 14.685,
-      "unrealized_pnl": 7.08
+      "current_price": 14.855,
+      "unrealized_pnl": 12.95
     },
     {
       "ticker": "NLY",
@@ -35,8 +35,8 @@
       "shares": 28.0584,
       "invested": 500.0,
       "exit_date_target": "2026-12-09",
-      "current_price": 17.7885,
-      "unrealized_pnl": -0.88
+      "current_price": 17.87,
+      "unrealized_pnl": 1.4
     }
   ],
   "closed": [
